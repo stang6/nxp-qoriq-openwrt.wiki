@@ -11,7 +11,7 @@
    ```bash
    sha256sum linux-4.14.336.tar.xz  
 
-   `Expected output: 0820fdb7971c6974338081c11fbf2dc869870501e7bdcac4d0ed58ba1f57b61c  linux-4.14.336.tar.xz`  
+   Expected output: 0820fdb7971c6974338081c11fbf2dc869870501e7bdcac4d0ed58ba1f57b61c  linux-4.14.336.tar.xz  
 
 4. Edit include/kernel-version.mk  
    a. Update kernel version  
