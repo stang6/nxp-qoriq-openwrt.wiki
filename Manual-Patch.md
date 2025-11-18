@@ -43,7 +43,7 @@ l. Build and verify:
 m. Go to AP to update triage
 
 
-# Manual Patch Packages
+# Manually Patch Packages
 
 **Example:** `package/system/ubox`
 
