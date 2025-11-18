@@ -17,6 +17,7 @@ Expected output:
 4. Edit include/kernel-version.mk
    a. Update kernel version
       `LINUX_VERSION-4.14 = .336`
+
    b. Update kernel hash
       `LINUX_KERNEL_HASH-4.14.336 = 0820fdb7971c6974338081c11fbf2dc869870501e7bdcac4d0ed58ba1f57b61c`
 
