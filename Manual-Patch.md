@@ -1,4 +1,4 @@
-# Hodaka Switch FW Manual Patch Packages
+# Manual Patch Packages
 
 **Example:** `package/system/ubox`
 
