@@ -1,5 +1,3 @@
-# How to Get the Kernel Package
-
 1. Visit the official Linux kernel website:  
    https://www.kernel.org/
 
