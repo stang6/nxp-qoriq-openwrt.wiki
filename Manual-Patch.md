@@ -1,3 +1,48 @@
+# Manually Patch Kernel
+
+a. `cd ~/ThinkEdge_FW/Hodaka_switch_firmware`
+
+b. `make target/linux/{clean,prepare} V=sc QUILT=1`
+
+c. `cd build_dir/target-aarch64_generic_glibc/linux-layerscape_armv8_64b/linux-4.14.336`
+
+d. `quilt push -a`
+
+e. `quilt new platform/900-ssrb-01xx-cve-xxxx-xxxx.patch`  
+   *(Replace with your patch name)*  
+   **Note:** 如果是產生 kernel 的 patch，檔名必須是 `platform/xxxx-*.patch`，不然不會產生到 kernel 的 patch。
+
+f. `quilt edit drivers/i2c/busses/i2c-imx.c`  
+   *(Replace with the file/code you want to modify)*
+
+g. `quilt diff`
+
+h. `quilt refresh`
+
+i. `cd ../../../../`  
+   *(Back to the source code path)*
+
+j. `make target/linux/update V=sc`
+
+k. Check patch directory:  
+   `ls target/linux/layerscape/patches-4.14/`
+
+l. Build and verify:  
+   `make target/linux/{clean,compile} -j22`
+
+   - **If error:**  
+     1. `make target/linux/{clean,compile} -j1 V=sc`  
+     2. Troubleshoot
+
+   - **If pass:**  
+     1. `git status`  
+     2. `git add xxxxx.patch`  
+     3. `git commit -m "message for the commit"`  
+     4. `git push`
+
+m. Go to AP to update triage
+
+
 # Manual Patch Packages
 
 **Example:** `package/system/ubox`
